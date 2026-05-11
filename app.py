@@ -13,7 +13,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-# Hide Streamlit chrome for a clean presentation
+# Hide ALL Streamlit chrome for a clean presentation
 st.markdown("""
 <style>
     #MainMenu {visibility: hidden;}
@@ -28,6 +28,14 @@ st.markdown("""
     }
     iframe {
         border: none !important;
+    }
+    /* Remove padding from the element container */
+    .element-container {
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .stVerticalBlock {
+        gap: 0 !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -61,10 +69,27 @@ html_content = (base / "index.html").read_text(encoding="utf-8")
 for filename, data_uri in images.items():
     html_content = html_content.replace(f'src="{filename}"', f'src="{data_uri}"')
 
-# Remove external CSS link and inject inline
+# Remove external CSS link and inject inline — with iframe fix for hero
+iframe_fix_css = """
+/* === IFRAME FIX: override vh-based hero inside Streamlit iframe === */
+.hero {
+    min-height: 850px !important;
+    height: auto !important;
+}
+.hero-bg {
+    height: 100% !important;
+}
+.hero-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 30% !important;
+}
+"""
+
 html_content = html_content.replace(
     '<link rel="stylesheet" href="style.css">',
-    f'<style>{css_content}</style>'
+    f'<style>{css_content}\n{iframe_fix_css}</style>'
 )
 
 # Remove external JS script and inject inline
@@ -73,5 +98,5 @@ html_content = html_content.replace(
     f'<script>{js_content}</script>'
 )
 
-# Render the full HTML page in an iframe
-st.components.v1.html(html_content, height=5000, scrolling=True)
+# Use a large but reasonable height
+st.components.v1.html(html_content, height=8000, scrolling=True)
