@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Loop Wardrobe | Suscripción Circular de Moda Infantil</title>
+    <meta name="description"
+        content="Ropa infantil premium de algodón orgánico. Suscripción circular sin residuos. Calidad que vuelve al ciclo — no al vertedero.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="loader-inner">
+            <div class="loader-logo">THE <span>LOOP</span></div>
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+            <p class="loader-text">Tejiendo el futuro...</p>
+        </div>
+    </div>
+
+    <!-- CURSOR -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <a href="#" class="logo">THE <span>LOOP</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+        <ul id="navMenu">
+            <li><a href="#problema">El Problema</a></li>
+            <li><a href="#proceso">Cómo Funciona</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#equipo">Equipo</a></li>
+        </ul>
+        <div class="nav-cta">
+            <a href="#planes" class="btn btn-primary" id="navCtaBtn">Únete ahora</a>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div id="mobileOverlay">
+        <ul>
+            <li><a href="#problema" class="mobile-link">El Problema</a></li>
+            <li><a href="#proceso" class="mobile-link">Cómo Funciona</a></li>
+            <li><a href="#planes" class="mobile-link">Planes</a></li>
+            <li><a href="#equipo" class="mobile-link">Equipo</a></li>
+            <li><a href="#planes" class="btn btn-primary mobile-link">Únete ahora</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="hero.png" alt="Niños con ropa The Loop Wardrobe" class="hero-img">
+            <div class="hero-overlay"></div>
+            <div class="hero-grain"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Suscripción Circular Nº1 en España
+            </div>
+            <h1 class="hero-title">
+                Ropa que crece<br>con tus hijos,<br>
+                <em>no en los vertederos.</em>
+            </h1>
+            <p class="hero-sub">Accede a un armario infinito de algodón orgánico. Paga por el uso, no por la posesión.
+                Calidad premium que vuelve al ciclo.</p>
+            <div class="hero-btns">
+                <a href="#planes" class="btn btn-primary btn-lg">Configura tu Box →</a>
+                <a href="#proceso" class="btn btn-ghost btn-lg">Ver cómo funciona</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hstat">
+                    <strong>+5.000</strong>
+                    <span>Familias felices</span>
+                </div>
+                <div class="hstat-divider"></div>
+                <div class="hstat">
+                    <strong>12 ton</strong>
+                    <span>CO₂ ahorrado</span>
+                </div>
+                <div class="hstat-divider"></div>
+                <div class="hstat">
+                    <strong>99.9%</strong>
+                    <span>Satisfacción</span>
+                </div>
+            </div>
+        </div>
+        <a href="#problema" class="scroll-hint" aria-label="Scroll">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </a>
+    </header>
+
+    <!-- PROBLEMA / IMPACTO -->
+    <section id="problema" class="impact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">La Realidad</span>
+                <h2>El problema que nadie resuelve</h2>
+                <p>La ropa infantil es la categoría con mayor desperdicio textil. Nosotros lo cambiamos.</p>
+            </div>
+            <div class="impact-grid">
+                <div class="impact-image reveal">
+                    <img src="Captura de pantalla 2026-05-04 082659.png" alt="Problema y solución The Loop Wardrobe"
+                        class="impact-img">
+                </div>
+                <div class="impact-stats reveal">
+                    <div class="istat-card">
+                        <div class="istat-icon">📈</div>
+                        <div class="istat-body">
+                            <h3>+21%</h3>
+                            <p>Subida del precio en ropa infantil en el último año.</p>
+                        </div>
+                    </div>
+                    <div class="istat-card">
+                        <div class="istat-icon">🌍</div>
+                        <div class="istat-body">
+                            <h3>73%</h3>
+                            <p>De las prendas infantiles acaban en vertederos cada mes.</p>
+                        </div>
+                    </div>
+                    <div class="istat-card">
+                        <div class="istat-icon">👕</div>
+                        <div class="istat-body">
+                            <h3>12 tallas</h3>
+                            <p>Un niño necesita en apenas 6 años de vida.</p>
+                        </div>
+                    </div>
+                    <div class="istat-card highlight-card">
+                        <div class="istat-icon">♻️</div>
+                        <div class="istat-body">
+                            <h3>30–45%</h3>
+                            <p>De ahorro real con The Loop frente a comprar ropa nueva.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO INTERACTIVO -->
+    <section id="proceso" class="process-section">
+        <div class="process-bg-glow"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Live Flow</span>
+                <h2>Sigue el viaje circular</h2>
+                <p>Cada prenda tiene historia. Interactúa con los pasos para ver en qué punto está la tuya.</p>
+            </div>
+            <div class="process-wrapper">
+                <!-- Step indicators -->
+                <div class="process-nav" id="processNav">
+                    <button class="pnav-btn active" data-step="0">
+                        <div class="pnav-icon">📦</div>
+                        <span>Tu Box llega</span>
+                        <div class="pnav-line"></div>
+                    </button>
+                    <button class="pnav-btn" data-step="1">
+                        <div class="pnav-icon">🧸</div>
+                        <span>Uso libre</span>
+                        <div class="pnav-line"></div>
+                    </button>
+                    <button class="pnav-btn" data-step="2">
+                        <div class="pnav-icon">🔄</div>
+                        <span>Retorno Loop</span>
+                        <div class="pnav-line"></div>
+                    </button>
+                    <button class="pnav-btn" data-step="3">
+                        <div class="pnav-icon">🧼</div>
+                        <span>Renovación</span>
+                        <div class="pnav-line last"></div>
+                    </button>
+                </div>
+                <!-- Step details -->
+                <div class="process-detail" id="processDetail">
+                    <div class="pdetail-card active" data-index="0">
+                        <div class="pdetail-badge">Paso 01</div>
+                        <h3>Envío Inteligente</h3>
+                        <p>Preparamos tu caja basándonos en la edad real y el crecimiento de tu hijo. Todo llega en
+                            packaging 100% compostable, con certificación GOTS en cada prenda.</p>
+                        <ul class="feature-list">
+                            <li><span class="fcheck">✓</span> Selección personalizada por edad</li>
+                            <li><span class="fcheck">✓</span> Packaging 100% compostable</li>
+                            <li><span class="fcheck">✓</span> Envío en 24–48h a toda España</li>
+                        </ul>
+                        <div class="pdetail-progress">
+                            <div class="pprogress-bar" style="width: 25%"></div>
+                        </div>
+                    </div>
+                    <div class="pdetail-card" data-index="1">
+                        <div class="pdetail-badge">Paso 02</div>
+                        <h3>Libertad de Uso</h3>
+                        <p>Que los niños sean niños. Nuestro seguro contra manchas y desgaste está incluido. Sin miedo,
+                            sin restricciones — solo aventuras a tope.</p>
+                        <ul class="feature-list">
+                            <li><span class="fcheck">✓</span> Seguro total contra manchas</li>
+                            <li><span class="fcheck">✓</span> Resistente a + de 50 lavados</li>
+                            <li><span class="fcheck">✓</span> Sin compromiso de compra</li>
+                        </ul>
+                        <div class="pdetail-progress">
+                            <div class="pprogress-bar" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <div class="pdetail-card" data-index="2">
+                        <div class="pdetail-badge">Paso 03</div>
+                        <h3>Recogida a Domicilio</h3>
+                        <p>¿Se le ha quedado pequeña? Un clic y pasamos a recogerla. Logística inversa optimizada, cero
+                            fricción — y la talla superior ya está de camino.</p>
+                        <ul class="feature-list">
+                            <li><span class="fcheck">✓</span> Recogida en 24h sin coste</li>
+                            <li><span class="fcheck">✓</span> Cero trámites ni formularios</li>
+                            <li><span class="fcheck">✓</span> Nueva talla automática</li>
+                        </ul>
+                        <div class="pdetail-progress">
+                            <div class="pprogress-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="pdetail-card" data-index="3">
+                        <div class="pdetail-badge">Paso 04</div>
+                        <h3>Renovación por Ozono</h3>
+                        <p>Cada prenda pasa por un túnel de ozono que elimina el 99.9% de bacterias, renovando la fibra
+                            para la siguiente familia. Como nueva, de verdad.</p>
+                        <ul class="feature-list">
+                            <li><span class="fcheck">✓</span> Calidad "Como nuevo" certificada</li>
+                            <li><span class="fcheck">✓</span> Ahorro de agua del 90%</li>
+                            <li><span class="fcheck">✓</span> Trazabilidad completa por QR</li>
+                        </ul>
+                        <div class="pdetail-progress">
+                            <div class="pprogress-bar" style="width: 100%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR -->
+    <section class="simulator-section">
+        <div class="container">
+            <div class="sim-card reveal">
+                <div class="sim-text">
+                    <span class="tag">Simulador</span>
+                    <h2>¿Qué box le corresponde?</h2>
+                    <p>Ajusta la edad de tu hijo y te decimos exactamente qué recibirás este mes.</p>
+                    <div class="sim-control">
+                        <label for="ageRange">Edad: <strong id="ageLabel">12 meses</strong></label>
+                        <div class="range-track">
+                            <input type="range" min="0" max="72" value="12" id="ageRange" class="age-slider">
+                            <div class="range-fill" id="rangeFill"></div>
+                        </div>
+                        <div class="range-marks">
+                            <span>0m</span><span>18m</span><span>3a</span><span>5a</span><span>6a</span>
+                        </div>
+                    </div>
+                    <div class="sim-result" id="simResult">
+                        <div class="sresult-plan" id="simPlan">Baby Box</div>
+                        <div class="sresult-desc" id="simDesc">Semanas de ternura y calor</div>
+                        <div class="sresult-items" id="simItems">6 bodies · 4 polainas · 2 gorros · 2 calcetines</div>
+                        <a href="#planes" class="btn btn-primary">Ver mi plan →</a>
+                    </div>
+                </div>
+                <div class="sim-visual">
+                    <img src="circular.png" alt="Prendas The Loop" id="simImage" class="sim-img">
+                    <div class="sim-badge-float" id="simBadge">
+                        <span id="simBadgeText">Baby Box</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANES -->
+    <section id="planes" class="pricing-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Suscripciones</span>
+                <h2>Planes que crecen contigo</h2>
+                <p>Sin contratos, sin sorpresas. Cancela cuando quieras.</p>
+            </div>
+            <div class="pricing-toggle reveal">
+                <span class="toggle-label active" id="tMensual">Mensual</span>
+                <div class="toggle-switch" id="billingToggle">
+                    <div class="toggle-thumb"></div>
+                </div>
+                <span class="toggle-label" id="tAnual">Anual <em class="badge-save">-20%</em></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card reveal">
+                    <div class="price-top">
+                        <h3>Baby Basic</h3>
+                        <div class="price-amount">
+                            <span class="price-num" data-monthly="39" data-yearly="31">39</span>
+                            <span class="price-unit">€/mes</span>
+                        </div>
+                        <p class="price-sub">Para empezar el viaje circular</p>
+                    </div>
+                    <ul class="feat-list">
+                        <li>6 prendas por box</li>
+                        <li>Algodón Orgánico GOTS</li>
+                        <li>Limpieza Ozono incluida</li>
+                        <li>Envíos y recogida gratis</li>
+                        <li class="muted">Seguro manchas — No incluido</li>
+                        <li class="muted">Estilista VIP — No incluido</li>
+                    </ul>
+                    <a href="mailto:hola@theloop.es" class="btn btn-outline-dark full-w" id="planBasicBtn">Empezar con
+                        Basic</a>
+                </div>
+                <div class="price-card popular reveal">
+                    <div class="popular-ribbon">⭐ RECOMENDADO</div>
+                    <div class="price-top">
+                        <h3>Explorer Box</h3>
+                        <div class="price-amount">
+                            <span class="price-num" data-monthly="59" data-yearly="47">59</span>
+                            <span class="price-unit">€/mes</span>
+                        </div>
+                        <p class="price-sub">El preferido de las familias Loop</p>
+                    </div>
+                    <ul class="feat-list">
+                        <li>10 prendas por box</li>
+                        <li>Seguro total anti-manchas</li>
+                        <li>Cambios de talla prioritarios</li>
+                        <li>Acceso a Ediciones Limitadas</li>
+                        <li>Trazabilidad por QR</li>
+                        <li class="muted">Estilista VIP — No incluido</li>
+                    </ul>
+                    <a href="mailto:hola@theloop.es" class="btn btn-primary full-w" id="planExplorerBtn">Empezar con
+                        Explorer</a>
+                </div>
+                <div class="price-card reveal">
+                    <div class="price-top">
+                        <h3>Growth Pack</h3>
+                        <div class="price-amount">
+                            <span class="price-num" data-monthly="79" data-yearly="63">79</span>
+                            <span class="price-unit">€/mes</span>
+                        </div>
+                        <p class="price-sub">Experiencia VIP completa</p>
+                    </div>
+                    <ul class="feat-list">
+                        <li>14 prendas por box</li>
+                        <li>Estilista VIP dedicado</li>
+                        <li>Personalización total de colores</li>
+                        <li>Regalos exclusivos cada mes</li>
+                        <li>Trazabilidad por QR</li>
+                        <li>Cambios ilimitados de talla</li>
+                    </ul>
+                    <a href="mailto:hola@theloop.es" class="btn btn-outline-dark full-w" id="planGrowthBtn">Empezar con
+                        Growth</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section id="equipo" class="team-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">El Equipo</span>
+                <h2>Quiénes están detrás</h2>
+                <p>Tres fundadores con una obsesión: hacer que la moda circular sea la norma, no la excepción.</p>
+            </div>
+            <div class="team-layout reveal">
+                <div class="team-photo-wrapper">
+                    <img src="Captura de pantalla 2026-05-04 082208.png" alt="Equipo fundador de The Loop Wardrobe"
+                        class="team-photo">
+                    <div class="team-photo-glow"></div>
+                </div>
+                <div class="team-members">
+                    <div class="member-card">
+                        <div class="member-num">01</div>
+                        <div class="member-info">
+                            <h4>Alex Mota</h4>
+                            <span>CEO & Co-fundador</span>
+                            <p>Experto en economía circular y cadena de suministro sostenible.</p>
+                        </div>
+                    </div>
+                    <div class="member-card">
+                        <div class="member-num">02</div>
+                        <div class="member-info">
+                            <h4>Alex Dominguez</h4>
+                            <span>CMO & Co-fundador</span>
+                            <p>Logística inversa y operaciones a escala. Ex-Amazon España.</p>
+                        </div>
+                    </div>
+                    <div class="member-card">
+                        <div class="member-num">03</div>
+                        <div class="member-info">
+                            <h4>Yannick Garnes</h4>
+                            <span>CTO & Co-fundador</span>
+                            <p>Tecnología de trazabilidad QR y plataforma de suscripción.</p>
+                        </div>
+                    </div>
+                    <div class="team-quote">
+                        <blockquote>"Cada prenda que no va al vertedero es una victoria. Estamos construyendo la
+                            infraestructura de la moda del futuro."</blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">FAQ</span>
+                <h2>Preguntas frecuentes</h2>
+            </div>
+            <div class="faq-list reveal" id="faqList">
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">¿Cómo sé qué talla me mandan?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Al registrarte introduces la edad y medidas de tu hijo. Nuestro algoritmo actualiza la
+                            selección automáticamente en cada envío según el crecimiento previsto.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">¿Qué pasa si una prenda se rompe o mancha?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Con el plan Explorer y Growth, el seguro total anti-manchas lo cubre todo. Con Baby Basic,
+                            cubrimos roturas accidentales (no desgaste severo).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">¿Puedo cancelar cuando quiera?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Sí, sin permanencia ni penalización. Solo avísanos con 15 días de antelación y gestionamos la
+                            recogida final sin coste.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">¿La ropa es realmente como nueva?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Usamos túneles de ozono médico que eliminan el 99.9% de bacterias y renuevan la fibra. Solo
+                            enviamos prendas que superan nuestro control de calidad visual y táctil.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">¿Envían a toda España?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Sí, península e islas. El envío y la recogida siempre son gratuitos, independientemente del
+                            plan que elijas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card reveal">
+                <div class="cta-glow"></div>
+                <span class="tag">Únete al cambio</span>
+                <h2>Tu primer box llega en 48h</h2>
+                <p>Más de 5.000 familias ya han dado el salto. Sin riesgos, sin permanencia.</p>
+                <div class="cta-btns">
+                    <a href="#planes" class="btn btn-primary btn-lg" id="ctaFinalBtn">Empezar ahora →</a>
+                    <a href="mailto:hola@theloop.es" class="btn btn-ghost btn-lg">Hablar con el equipo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="logo">THE <span>LOOP</span></a>
+                <p>Cambiando las reglas del juego textil desde 2024.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-link" id="igLink" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" id="liLink" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="4" />
+                            <line x1="8" y1="11" x2="8" y2="16" />
+                            <line x1="8" y1="8" x2="8" y2="8.01" />
+                            <path d="M12 16v-5m4 5v-3a2 2 0 00-4 0" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="flink-col">
+                    <h5>Empresa</h5>
+                    <a href="#equipo">Misión</a>
+                    <a href="#problema">Impacto</a>
+                    <a href="#equipo">Equipo</a>
+                </div>
+                <div class="flink-col">
+                    <h5>Producto</h5>
+                    <a href="#proceso">Cómo funciona</a>
+                    <a href="#planes">Planes</a>
+                    <a href="#">Trazabilidad QR</a>
+                </div>
+                <div class="flink-col">
+                    <h5>Soporte</h5>
+                    <a href="#faq">FAQ</a>
+                    <a href="mailto:hola@theloop.es">Contacto</a>
+                    <a href="#">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 The Loop Wardrobe · Hecho con 💚 por el planeta · <a
+                    href="mailto:hola@theloop.es">hola@theloop.es</a></p>
+        </div>
+    </footer>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
